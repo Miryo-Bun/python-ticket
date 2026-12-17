@@ -1,0 +1,5 @@
+a = list(map(int, input().split()))
+print(100 - sum(a))
+print([x**2 for x in a])
+h = sorted(x for x in a if 5 <= x <= 55)
+print(*h if h else "NO")
